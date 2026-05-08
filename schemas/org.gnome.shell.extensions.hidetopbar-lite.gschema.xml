@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="hidetopbar-lite">
+  <schema id="org.gnome.shell.extensions.hidetopbar-lite" path="/org/gnome/shell/extensions/hidetopbar-lite/">
+    <key name="enable-intellihide" type="b">
+      <default>true</default>
+      <summary>Enable intellihide</summary>
+      <description>Hide the top bar when a window overlaps it or is maximized.</description>
+    </key>
+    <key name="enable-mouse-trigger" type="b">
+      <default>true</default>
+      <summary>Enable mouse trigger</summary>
+      <description>Reveal the top bar when the mouse hits the top edge of the screen.</description>
+    </key>
+    <key name="pressure-threshold" type="i">
+      <default>100</default>
+      <summary>Pressure threshold</summary>
+      <description>The pressure required to trigger the barrier.</description>
+    </key>
+  </schema>
+</schemalist>

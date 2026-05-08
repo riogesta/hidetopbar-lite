@@ -1,0 +1,12 @@
+{
+  "shell-version": [
+    "49",
+    "50"
+  ],
+  "uuid": "hidetopbar-lite@rg.unknown",
+  "name": "Hide Top Bar Lite",
+  "settings-schema": "org.gnome.shell.extensions.hidetopbar-lite",
+  "description": "A lightweight, zero-resource version of Hide Top Bar. Focuses on efficiency using reactive signals.",
+  "url": "https://github.com/riogesta/hidetopbar-lite",
+  "gettext-domain": "hidetopbar-lite"
+}
